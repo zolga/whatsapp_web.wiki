@@ -1,2 +1,2 @@
-Web chat inspired by whatsapp.
-The app was implemented with react, heruko and redis as the database.
+Web chat inspired by Whatsapp.
+The app was implemented with react, Haruko and redis as the database.
